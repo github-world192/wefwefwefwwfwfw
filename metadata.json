@@ -1,0 +1,7 @@
+{
+  "name": "Discover California",
+  "description": "A premium travel and exploration app for discovering California's best destinations, festivals, and AI-powered trip planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
